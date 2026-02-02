@@ -1,0 +1,101 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: http://cf3vAaKPnmxME9d:VIAqoWpQElXp8oG@localhost:15284/storage/emulated/0/yes.html
+Subject: For You
+Date: Mon, 2 Feb 2026 23:47:32 +0800
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--boRPTvykaixUXlHuTdLAU2CL3i6ArUi4XcDPY3vbBp----"
+
+
+------MultipartBoundary--boRPTvykaixUXlHuTdLAU2CL3i6ArUi4XcDPY3vbBp----
+Content-Type: text/html
+Content-ID: <frame-48E5FA243E26565F639377D54020C594@mhtml.blink>
+Content-Transfer-Encoding: binary
+Content-Location: http://cf3vAaKPnmxME9d:VIAqoWpQElXp8oG@localhost:15284/storage/emulated/0/yes.html
+
+<!DOCTYPE html><html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8"><link rel="stylesheet" type="text/css" href="cid:css-d65972e9-e858-4884-b3a2-ca196c346efc@mhtml.blink" />
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For You</title>
+  
+</head>
+<body>  <div class="envelope" id="envelope">
+    <div class="envelope-text">Tap to open 💌</div>
+  </div>  <div class="card" id="letter">
+    <h1>Hi Ashley</h1><p>
+  I know this is unexpected, on a very random day but I wanted to be honest for once and say this properly.
+</p>
+
+<p>
+  You probably don’t really know me. We don’t talk, we don’t see each other, and I’m not from your school or part of your circle. But around 2 years ago, we met somewhere online. We talked for a bit, exchanged Igs, and those conversations were simple but genuinely nice to me. Somewhere in that short time, I realized I liked you.
+</p>
+
+<p>
+  It might be hard to believe, but ever since we first talked, something stuck. I kept asking myself if it was just infatuation, but as days passed, the feeling didn’t fade. When contact suddenly stopped, I was confused, but I chose not to push or assume anything.
+</p>
+
+<p>
+  What I do know is that I like you not just because you’re attractive you are, how smart you are, admired by a lot of people,  and especially very gorgeous. and the way you carry yourself. Even the small things, like how you treated your little brother. 
+</p>
+
+<p>
+  I went back and forth for a long time deciding whether to send this. Part of me hesitated, part of me was just scared. But I didn’t want fear to be the reason I stayed silent again.
+</p>
+
+<p>
+  I’m not expecting anything from this. You can take it as an anonymous confession for now.
+</p>
+
+<button class="reveal-btn">Reveal who I am</button>
+
+<div class="identity" id="identity">
+  tite
+</div>
+
+<div class="footer">
+  Made with honesty <span class="heart">♥</span>
+</div>
+
+  </div>  
+</body></html>
+------MultipartBoundary--boRPTvykaixUXlHuTdLAU2CL3i6ArUi4XcDPY3vbBp----
+Content-Type: text/css
+Content-Transfer-Encoding: binary
+Content-Location: cid:css-d65972e9-e858-4884-b3a2-ca196c346efc@mhtml.blink
+
+@charset "utf-8";
+
+* { box-sizing: border-box; }
+
+body { margin: 0px; padding: 0px; font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; background: linear-gradient(135deg, rgb(252, 231, 243), rgb(255, 228, 230)); display: flex; justify-content: center; align-items: center; min-height: 100vh; color: rgb(31, 41, 51); }
+
+.envelope { background: rgb(255, 255, 255); width: 320px; height: 220px; border-radius: 16px; box-shadow: rgba(0, 0, 0, 0.15) 0px 15px 30px; display: flex; justify-content: center; align-items: center; cursor: pointer; transition: transform 0.3s; }
+
+.envelope:hover { transform: translateY(-6px); }
+
+.envelope-text { font-size: 1.1rem; color: rgb(190, 18, 60); font-weight: 600; }
+
+.card { display: none; background: rgb(255, 255, 255); max-width: 720px; width: 92%; padding: 45px 40px; border-radius: 22px; box-shadow: rgba(0, 0, 0, 0.12) 0px 25px 45px; line-height: 1.7; animation: 0.6s ease 0s 1 normal forwards running fadeIn; }
+
+@keyframes fadeIn { 
+  0% { opacity: 0; transform: scale(0.96); }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+h1 { text-align: center; font-size: 2.2rem; margin-bottom: 28px; color: rgb(190, 18, 60); }
+
+p { font-size: 1.05rem; margin-bottom: 18px; }
+
+.signature { margin-top: 30px; font-weight: 500; }
+
+.footer { margin-top: 35px; text-align: center; font-size: 0.85rem; color: rgb(107, 114, 128); }
+
+.heart { color: rgb(225, 29, 72); }
+
+.reveal-btn { display: block; margin: 35px auto 0px; padding: 12px 26px; border-radius: 999px; border: none; background: rgb(190, 18, 60); color: rgb(255, 255, 255); font-size: 0.95rem; cursor: pointer; transition: background 0.3s, transform 0.2s; }
+
+.reveal-btn:hover { background: rgb(159, 18, 57); transform: translateY(-2px); }
+
+.identity { display: none; text-align: center; margin-top: 20px; font-size: 1rem; font-weight: 500; color: rgb(55, 65, 81); }
+------MultipartBoundary--boRPTvykaixUXlHuTdLAU2CL3i6ArUi4XcDPY3vbBp------
